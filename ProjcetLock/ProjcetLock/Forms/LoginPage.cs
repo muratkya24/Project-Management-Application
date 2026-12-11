@@ -6,7 +6,7 @@ namespace ProjePilot.Forms
 {
     public partial class LoginPage : Form
     {
-        private const string connectionString = "Server=localhost;Database=vtys;Uid=root;Pwd='147147';";
+        private static readonly string ConnectionString = Db.ConnectionString;
         MySqlConnection connection = new MySqlConnection(ConnectionString);
         MySqlCommand command;
         MySqlDataReader dataReader;

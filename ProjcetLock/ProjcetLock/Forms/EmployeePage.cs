@@ -8,7 +8,7 @@ namespace ProjePilot.Forms
 {
     public partial class EmployeePage : Form
     {
-        private const string ConnectionString = "Server=localhost;Database=vtys;Uid=root;Pwd='147147';";
+        private static readonly string ConnectionString = Db.ConnectionString;
         private int userId;
         private int employeeId;
         MySqlConnection connection = new MySqlConnection(ConnectionString);

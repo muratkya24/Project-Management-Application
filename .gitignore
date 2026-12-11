@@ -1,0 +1,7 @@
+# Visual Studio önbelleği ve derleme çıktıları
+.vs/
+bin/
+obj/
+packages/
+*.user
+*.suo

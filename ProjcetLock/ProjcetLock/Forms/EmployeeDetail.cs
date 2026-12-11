@@ -9,7 +9,7 @@ namespace ProjcetLock.Forms
 {
     public partial class EmployeeDetail : Form
     {
-        private const string connectionString = "Server=localhost;Database=vtys;Uid=root;Pwd='147147';";
+        private static readonly string connectionString = ProjePilot.Db.ConnectionString;
         private int userId; 
         private int employeeId;
         private MySqlConnection connection = new MySqlConnection(connectionString);

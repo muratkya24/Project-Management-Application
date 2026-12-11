@@ -8,7 +8,7 @@ namespace ProjePilot.Forms
 {
     public partial class TaskPage : Form
     {
-        private const string ConnectionString = "Server=localhost;Database=vtys;Uid=root;Pwd='147147';";
+        private static readonly string ConnectionString = Db.ConnectionString;
         private int userId;
         MySqlConnection connection = new MySqlConnection(ConnectionString);
         MySqlCommand command;

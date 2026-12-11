@@ -10,7 +10,7 @@ namespace ProjePilot.Forms
         private int selectedTaskId;
         private int userId;
 
-        private const string ConnectionString = "Server=localhost;Database=vtys;Uid=root;Pwd='147147';Convert Zero Datetime = True;";
+        private static readonly string ConnectionString = Db.ConnectionString + "Convert Zero Datetime = True;";
 
         private MySqlConnection connection;
         private MySqlCommand command;
